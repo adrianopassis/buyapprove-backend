@@ -37,3 +37,30 @@ The project follows a modular monolith architecture, with the backend developed 
 This project is currently under development.
 
 The first step is to configure the development environment and implement company management.
+
+
+## Database Setup
+
+The project uses PostgreSQL 15 with Docker Compose.
+
+Create a `.env` file based on `.env.example` and configure your local database credentials.
+
+Start the database:
+
+```bash
+docker compose up -d
+```
+
+Check the container status:
+
+```bash
+docker compose ps
+```
+
+Stop the database:
+
+```bash
+docker compose down
+```
+
+The PostgreSQL database runs on localhost:5432.
